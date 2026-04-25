@@ -1,4 +1,4 @@
-# TEAM RED – Student Team Members Management Application
+# Project Neon – Student Team Members Management Application
 
 > **Course:** 21CSS301T – Full Stack Development  
 > **Assessment:** CLAT-2 (Online Assessment)  
@@ -16,7 +16,7 @@ A full-stack web application to manage student team members. Users can add membe
 ## 🗂️ Project Structure
 
 ```
-TEAM-RED/
+Project-Neon/
 ├── backend/
 │   ├── models/
 │   │   └── Member.js          # Mongoose schema
@@ -60,8 +60,8 @@ TEAM-RED/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/TEAM-RED.git
-cd TEAM-RED
+git clone https://github.com/<your-username>/Project-Neon.git
+cd Project-Neon
 ```
 
 ### 2. Setup Backend
